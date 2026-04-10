@@ -1480,7 +1480,8 @@ void sprd_tb_thread()
 }
 #endif
 
-int cpu_core_thermal_limit(int cluster, int max_core)
+extern int cpu_core_thermal_limit(int cluster, int max_core);
+/*
 {
 
 	struct sd_dbs_tuners *sd_tuners = g_sd_tuners;
@@ -1496,6 +1497,7 @@ int cpu_core_thermal_limit(int cluster, int max_core)
 
 	return 0;
 }
+*/
 
 static void __init sprd_hotplug_init(void)
 {
