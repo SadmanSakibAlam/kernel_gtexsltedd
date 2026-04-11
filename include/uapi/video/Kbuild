@@ -1,4 +1,7 @@
 # UAPI Header export list
+header-y += edid.h
+header-y += sisfb.h
+header-y += uvesafb.h
 header-y += sprd_adf.h
 header-y += sprd_isp.h
 header-y += sensor_drv_k.h
